@@ -137,6 +137,8 @@
     .card-badge-link { flex-shrink: 0; line-height: 0; border-radius: 50%; }
     .card-badge-link:hover .card-badge { transform: scale(1.05); }
     .card-badge-link:focus-visible { outline: 2px solid #58a6ff; outline-offset: 3px; }
+    .card-badge.certificate { width: 140px; height: auto; border-radius: 6px; }
+    .card-badge-link.certificate { border-radius: 6px; }
     .card-body { flex: 1; min-width: 0; }
 
     /* ── About ── */
@@ -567,16 +569,24 @@
         <div>
           <span class="section-label">QML</span>
           <h2>Quantum Machine Learning</h2>
-          <p class="section-intro">My portfolio roadmap: one project per algorithm from the cheatsheet below, each built as a classical machine learning model and as its quantum machine learning counterpart, then compared.</p>
+          <p class="section-intro">My quantum machine learning studies and portfolio roadmap: one project per classic machine learning algorithm, each built as a classical machine learning model and as its quantum machine learning counterpart, then compared.</p>
         </div>
         <span class="section-chevron" aria-hidden="true">▾</span>
       </summary>
       <div class="section-body">
-        <div class="qml-roadmap-wrapper">
-          <a href="ml_algorithms_qml_1920x1080.png" target="_blank" rel="noopener">
-            <img src="ml_algorithms_qml_1920x1080.png" alt="Cheatsheet of 20 machine learning algorithms and their quantum machine learning connections" class="qml-roadmap-img" />
-          </a>
-          <div class="qml-roadmap-caption">Machine Learning Algorithms + Quantum ML · click to open full size</div>
+        <h3 class="cards-group-label">🎓 Course</h3>
+        <div class="cards">
+          <div class="card card-with-badge">
+            <a href="Applied-Quantum-Machine-Learning-Using-Qiskit-Certificate.jpg" target="_blank" rel="noopener" class="card-badge-link certificate" title="Open certificate at full size"><img src="Applied-Quantum-Machine-Learning-Using-Qiskit-Certificate.jpg" alt="Applied Quantum Machine Learning Using Qiskit certificate of completion" class="card-badge certificate" /></a>
+            <div class="card-body">
+              <div class="card-header-row">
+                <div class="card-title">Applied Quantum Machine Learning Using Qiskit</div>
+                <span class="card-type course">Course</span>
+              </div>
+              <div class="card-meta">Maven · Dr. Muhammad Faryad</div>
+              <a class="card-link" href="https://maven.com/faryad/aqml/" target="_blank" rel="noopener">→ Visit Maven</a>
+            </div>
+          </div>
         </div>
 
         <h3 class="cards-group-label">🗺️ Roadmap</h3>
